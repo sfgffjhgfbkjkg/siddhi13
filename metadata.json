@@ -1,0 +1,5 @@
+{
+  "name": "Emoji-fy: AI Text to Emoji Converter",
+  "description": "An innovative AI-powered application that transforms plain text into expressive, emoji-rich content. Users can control the intensity of the 'emoji-fication' and get an analysis of the text's tone, showcasing advanced NLP capabilities.",
+  "requestFramePermissions": []
+}
